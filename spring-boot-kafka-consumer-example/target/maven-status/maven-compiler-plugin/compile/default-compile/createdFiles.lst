@@ -1,0 +1,4 @@
+com\techprimers\kafka\springbootkafkaconsumerexample\listener\KafkaConsumer.class
+com\techprimers\kafka\springbootkafkaconsumerexample\model\TransferMessage.class
+com\techprimers\kafka\springbootkafkaconsumerexample\SpringBootKafkaConsumerExampleApplication.class
+com\techprimers\kafka\springbootkafkaconsumerexample\config\KafkaConfiguration.class
